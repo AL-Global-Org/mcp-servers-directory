@@ -167,7 +167,7 @@ Search defaults to the server catalog. Use `--scope all` to include ta-amps seed
 | [MarkItDown](https://github.com/microsoft/markitdown) | Convert files and URLs to Markdown; local trusted use, with access to the server user's files and network. | Microsoft ✅ | Python | stdio, http, sse  | `pip install markitdown-mcp` |
 | [Microsoft Learn](https://learn.microsoft.com/en-us/training/support/mcp) | Search Microsoft documentation and code samples, and retrieve complete articles. | Microsoft ✅ |  | http  | `(remote HTTP) https://learn.microsoft.com/api/mcp` |
 | [Notion](https://github.com/makenotion/notion-mcp-server) | Query and update Notion pages and databases. | Notion ✅ | TypeScript | http 🔑 | `(remote) https://mcp.notion.com/mcp` |
-| [Teleion Org Brain](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit) | Free Remote OAuth 2.1 MCP Org Brain for Grok Bot and AI agents: 9 workspace tools for shared files, approved rules, revision checks, and draft holds. | Teleion Labs ✅ |  | http  | `(remote HTTP OAuth 2.1) https://app.teleionlabs.com/mcp/v1` |
+| [Teleion Org Brain](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit) | Free Remote OAuth 2.1 MCP Org Brain for Grok Bot, Cursor, and Claude powered by a live vector database and graph database. | Teleion Labs ✅ |  | http  | `(remote HTTP OAuth 2.1) https://app.teleionlabs.com/mcp/v1` |
 | [Todoist](https://github.com/todoist/todoist-mcp) | Manage projects and tasks in the authorized Todoist account. | Doist ✅ |  | http, stdio 🔑 | `(remote OAuth) https://ai.todoist.net/mcp` |
 
 ### Search & Retrieval Engines (4)

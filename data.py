@@ -252,11 +252,11 @@ SERVERS: list[Server] = [
            repo="https://github.com/browserbase/mcp-server-browserbase", auth_required=True, tags=("browser", "cloud")),
 
     # --- Cloud & DevOps ---
-    Server("Teleion Org Brain", "Free Remote OAuth 2.1 MCP Org Brain for Grok Bot and AI agents: 9 workspace tools for shared files, approved rules, revision checks, and draft holds.",
+    Server("Teleion Org Brain", "Free Remote OAuth 2.1 MCP Org Brain for Grok Bot, Cursor, and Claude powered by a live vector database and graph database.",
            Category.productivity, "Teleion Labs", official=True, transports=(Transport.http,),
            install="(remote HTTP OAuth 2.1) https://app.teleionlabs.com/mcp/v1",
            repo="https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit",
-           tags=("teleion", "org-brain", "grok-bot", "oauth", "memory", "governance")),
+           tags=("teleion", "org-brain", "grok-bot", "vector-database", "graph-database", "memory")),
     Server("Teleion Fabric", "Lease Tasks and search versioned Task Objects. Public access is documented through 2026-12-31.",
            Category.cloud_devops, "Teleion Labs", official=True, transports=(Transport.http,),
            install="(remote HTTP) https://fabric.teleionlabs.com/mcp",
