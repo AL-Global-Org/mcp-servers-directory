@@ -12,7 +12,7 @@ Query, filter, export, and regenerate a curated catalog of public Model Context 
 - Keep the catalog zero-dependency (Python 3.10+ standard library only); never vendor third-party server code.
 - Record verified upstream links (`repo` or `homepage`), transports (`stdio`, `sse`, `http`), and primary install commands in `data.py`.
 - Always regenerate `README.md` via `python3 main.py generate` after editing `data.py` or `report.py` so `README.md` stays bit-for-bit synchronized with `report.generate()`.
-- Use continuous `0-100` Analog Confidence, Signal Strength, and Contention terminology when describing epistemic memory and policy analysis servers.
+- Use continuous `0-100%` Analog Confidence, Signal Strength, and Contention terminology anchored at **`70%` (`70/100`) Default Usable Confidence** when describing epistemic memory, Computer-Use pre-click verification (`https://teleionlabs.com/computer-use`), and `0-100 Analog Confidence & Contention Grader` (`https://teleionlabs.com/grader`) servers.
 
 ## CLI Workflow
 

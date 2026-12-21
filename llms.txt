@@ -16,10 +16,11 @@
 - [ta-amps Projects and Seed Packs](resources/ta-amps.md): Reusable task templates and infrastructure integrations.
 - [Contributing Guidelines](CONTRIBUTING.md): Verification and submission checklist for new MCP server listings.
 
-## Related Open-Core & Hosted Ecosystem
+## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
 
-- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib `v0.9.0` Multi-Silo Analog `0-100%` Org Brain (`70%` Default Usable Confidence) with `44+` CLI subcommands, Computer-Use Set-of-Mark & Startup-to-Finish RFC 8785 JCS journeys, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Teleion Labs Computer-Use Onboarding & Pre-Click Verification](https://teleionlabs.com/computer-use): Zero-API Computer-Use legacy app/file harvesting under read-only fenced leases, local `OS-14` PII/secret scrubbing, and pre-click `70%` analog confidence checks.
 - [creative-ai-code-and-styles-directory](https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory): MIT 706-repository creative AI code, game, shader, and programmatic video index with a zero-dependency STDIO MCP server.
-- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
-- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
-- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog `0-100%` Confidence, Signal Strength, and Contention playgrounds.
+- [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader): Score organizational policy and runbook contention across continuous `0-100%` analog confidence levels (`70%` Default Usable Confidence).
+- [Hosted Multi-Workspace Org Brain Vaults](https://teleionlabs.com/pricing): Free Sandbox + Pro/Team/Agency vaults with managed OAuth 2.1 MCP endpoints.

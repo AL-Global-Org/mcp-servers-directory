@@ -1,6 +1,6 @@
 # Security Policy
 
-This repository contains catalog metadata and a small stdlib-only CLI — no
+This repository contains catalog metadata and a small stdlib-only CLI - no
 network calls, no secrets, no execution of listed servers.
 
 ## Reporting

@@ -63,7 +63,10 @@ def test_first_party_ecosystem_entries_and_docs():
     names = {s.name for s in data.SERVERS}
     assert "org-brain-generator" in names
     assert "creative-ai-code-and-styles-directory" in names
-    assert "Teleion Labs Analog Org Brain & Policy Contradiction Shield" in names
+    assert "Teleion Labs Analog Org Brain & 0-100 Confidence Grader" in names
+    assert "Windows-MCP" in names
+    assert "Screenpipe" in names
+    assert "agent-desktop" in names
 
     root = Path(report.__file__).resolve().parent
     readme_text = (root / "README.md").read_text(encoding="utf-8")
@@ -72,6 +75,7 @@ def test_first_party_ecosystem_entries_and_docs():
 
     for url in (
         "https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+        "https://teleionlabs.com/computer-use",
         "https://amarel-taylor-scott.github.io/playgrounds/",
         "https://teleionlabs.com/grader",
         "https://teleionlabs.com/pricing",
@@ -91,7 +95,7 @@ def test_first_party_ecosystem_entries_and_docs():
         re.IGNORECASE,
     )
     for doc_name, content in (("README.md", readme_text), ("SKILL.md", skill_text), ("llms.txt", llms_text)):
-        assert "\u2014" not in content, f"em-dash found in {doc_name}"
+        assert chr(0x2014) not in content, f"em-dash found in {doc_name}"
         assert not banned_re.search(content), f"banned phrase found in {doc_name}"
 
 

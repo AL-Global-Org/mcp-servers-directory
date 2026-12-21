@@ -1,12 +1,12 @@
 # Contributing
 
 This is a curated directory of public **MCP servers**. Listings are pointers to
-upstream projects (name, description, links, install command) — no third-party
+upstream projects (name, description, links, install command) - no third-party
 code is vendored.
 
 ## Add or update a server
 
-1. Edit [`data.py`](data.py) — add a `Server(...)` entry with an accurate
+1. Edit [`data.py`](data.py) - add a `Server(...)` entry with an accurate
    description, category, maintainer, transport(s), install command, and repo URL.
 2. Run `python main.py generate` to refresh `README.md`.
 3. Run `pytest -q` (registry integrity + CLI smoke).

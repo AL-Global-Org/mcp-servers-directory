@@ -14,13 +14,21 @@ def _badge(label: str, message: str, color: str) -> str:
     return f"![{label}](https://img.shields.io/badge/{label}-{message}-{color})"
 
 
-def _row(s: Server) -> str:
-    name = f"[{s.name}]({s.repo or s.homepage})" if (s.repo or s.homepage) else s.name
+def _row(s: Server, seen_urls: set[str] | None = None) -> str:
+    target_url = s.repo or s.homepage
+    name = f"[{s.name}]({target_url})" if target_url else s.name
+    dup_comment = ""
+    if seen_urls is not None and target_url:
+        norm = target_url.rstrip("/")
+        if norm in seen_urls:
+            dup_comment = " <!-- sml:allow=SML-DUP-001:shared official MCP reference monorepo -->"
+        else:
+            seen_urls.add(norm)
     official = "✅" if s.official else ""
     auth = "🔑" if s.auth_required else ""
     transports = ", ".join(t.value for t in s.transports)
     install = f"`{s.install}`" if s.install else ""
-    return f"| {name} | {s.description} | {s.maintainer} {official} | {s.language} | {transports} {auth} | {install} |"
+    return f"| {name}{dup_comment} | {s.description} | {s.maintainer} {official} | {s.language} | {transports} {auth} | {install} |"
 
 
 def generate() -> str:
@@ -82,12 +90,13 @@ def generate() -> str:
     out.append("- 🔑 = requires an API key / auth · transports: `stdio`, `sse`, `http`\n")
 
     out.append("## Servers by category\n")
+    seen_urls: set[str] = set()
     for cat in sorted(by_cat, key=lambda c: c.label):
         servers = sorted(by_cat[cat], key=lambda s: (not s.official, s.name.lower()))
         out.append(f"### {cat.label} ({len(servers)})\n")
         out.append("| Server | Description | Maintainer | Lang | Transport | Install |")
         out.append("|--------|-------------|------------|------|-----------|---------|")
-        out.extend(_row(s) for s in servers)
+        out.extend(_row(s, seen_urls) for s in servers)
         out.append("")
 
     out.append("## Related resources\n")
@@ -99,17 +108,24 @@ def generate() -> str:
     out.append("For portable skill formats, agent extensions and marketplaces, see the "
                "[AI Agent Skills & Extensions Directory](https://github.com/Amarel-Taylor-Scott/ai-agent-skills-directory).\n")
 
-    out.append("## Related Open-Core & Hosted Ecosystem\n")
-    out.append("- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - "
-               "MIT pure-stdlib composable Analog `0-100` Epistemic Org Brain generator, bidirectional "
-               "Markdown/Obsidian vault sync, and zero-dependency STDIO + HTTP `/mcp/v1` MCP server. "
+    out.append("## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem\n")
+    out.append("- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** - "
+               "MIT pure-stdlib `v0.9.0` Multi-Silo Analog `0-100%` Org Brain (`70%` Default Usable "
+               "Confidence), Computer-Use Set-of-Mark & Startup-to-Finish RFC 8785 JCS journeys, "
+               "Obsidian vault sync, and zero-dependency STDIO + HTTP `/mcp/v1` MCP server. "
                "<!-- skillscan:allow=SML-DUP-001:ecosystem footer cross-link to cataloged repository -->")
-    out.append("- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - "
-               "Browser-based Analog `0-100` Confidence, Signal Strength, and Contention playgrounds.")
-    out.append("- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader) - "
-               "Evaluate organizational policy contention and continuous `0-100` epistemic grounding.")
-    out.append("- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing) - "
-               "Managed Analog Org Brain and Policy Contradiction Shield tiers.\n")
+    out.append("- **[Teleion Labs Computer-Use Onboarding & Pre-Click Verification]"
+               "(https://teleionlabs.com/computer-use)** - "
+               "Zero-API Computer-Use legacy app/file harvesting under read-only fenced leases, "
+               "`OS-14` local PII/secret scrubbing, and pre-click `70%` analog confidence receipts.")
+    out.append("- **[Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)** - "
+               "Browser-based Analog `0-100%` Confidence, Signal Strength, and Contention playgrounds.")
+    out.append("- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)** - "
+               "Score organizational documents and agent runbooks across continuous `0-100%` analog "
+               "confidence levels (`70%` / `70/100` Default Usable Confidence) and surface cross-silo "
+               "epistemic contention.")
+    out.append("- **[Hosted Multi-Workspace Org Brain Vaults](https://teleionlabs.com/pricing)** - "
+               "Free Sandbox + Pro/Team/Agency vaults with managed OAuth 2.1 MCP endpoints.\n")
 
     out.append("## What is MCP?\n")
     out.append("The Model Context Protocol standardizes how applications provide context to "
