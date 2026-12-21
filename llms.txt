@@ -1,0 +1,25 @@
+# MCP Servers Directory
+
+> Curated, machine-readable registry and pure-stdlib Python CLI (`mcp-dir`) for discovering, searching (lexical and SQLite FTS5 BM25), filtering, and exporting public Model Context Protocol (MCP) servers across 16 categories, alongside linked seed packs, retrievers, vector-search libraries, design skills, and motion tools.
+
+## Core Documentation & Entry Points
+
+- [README.md](README.md): Full categorized MCP server tables, quick-start commands, and ecosystem overview.
+- [SKILL.md](SKILL.md): Agent skill workflow and guardrails for querying and maintaining the MCP registry.
+- [data.py](data.py): Typed `Server`, `Category`, and `Transport` registry definitions (`SERVERS`).
+- [main.py](main.py): Zero-dependency CLI supporting `list`, `search` (`--mode lexical|bm25`), `packs`, `categories`, `stats`, `export`, and `generate`.
+- [report.py](report.py): Deterministic `README.md` generator synchronized with `data.py`.
+
+## Linked Guides & Resources
+
+- [Search and Retrieval Guide](resources/search-and-retrieval.md): Offline comparison of lexical search, BM25, vector retrieval, and reranking across bundled catalogs.
+- [ta-amps Projects and Seed Packs](resources/ta-amps.md): Reusable task templates and infrastructure integrations.
+- [Contributing Guidelines](CONTRIBUTING.md): Verification and submission checklist for new MCP server listings.
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [creative-ai-code-and-styles-directory](https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory): MIT 706-repository creative AI code, game, shader, and programmatic video index with a zero-dependency STDIO MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.

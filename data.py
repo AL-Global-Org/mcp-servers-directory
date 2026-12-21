@@ -1,8 +1,8 @@
-"""MCP Servers Directory — curated registry.
+"""MCP Servers Directory - curated registry.
 
 A catalog of Model Context Protocol (MCP) servers: small programs that expose
 tools, resources, and prompts to MCP-compatible clients (Claude Desktop, IDEs,
-agents). Entries are public projects catalogued with links — no third-party
+agents). Entries are public projects catalogued with links - no third-party
 code is vendored here.
 
 Each entry records: name, description, category, maintainer, whether it is an
@@ -79,7 +79,7 @@ class Server:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public MCP servers (links only; no vendored code).
+# Registry - curated, public MCP servers (links only; no vendored code).
 # ---------------------------------------------------------------------------
 SERVERS: list[Server] = [
     # --- Filesystem & local ---
@@ -461,6 +461,22 @@ SERVERS: list[Server] = [
            Category.memory_knowledge, "Chroma", official=True, language="Python",
            install="uvx chroma-mcp",
            repo="https://github.com/chroma-core/chroma-mcp", tags=("vector", "rag")),
+    Server("org-brain-generator",
+           "Pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, bidirectional Markdown/Obsidian vault sync, and zero-dependency JSON-RPC 2.0 STDIO + loopback Streamable HTTP /mcp/v1 MCP server.",
+           Category.memory_knowledge, "Teleion Labs", official=True, language="Python",
+           transports=(Transport.stdio, Transport.http),
+           install="org-brain-generator serve-mcp --transport stdio",
+           repo="https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+           homepage="https://amarel-taylor-scott.github.io/playgrounds/",
+           tags=("org-brain", "epistemic", "obsidian", "vault-sync", "memory", "stdlib")),
+    Server("Teleion Labs Analog Org Brain & Policy Contradiction Shield",
+           "Hosted Analog 0-100 Epistemic Org Brain and Policy Contradiction Shield scoring Confidence, Signal Strength, and Contention across organizational memory over remote Streamable HTTP MCP.",
+           Category.memory_knowledge, "Teleion Labs", official=True,
+           transports=(Transport.http,),
+           install="(remote HTTP OAuth 2.1) https://teleionlabs.com/mcp/v1",
+           homepage="https://teleionlabs.com",
+           auth_required=True,
+           tags=("teleion", "analog-org-brain", "contradiction-shield", "epistemic", "policy", "memory")),
 
     # --- Design & visualization ---
     Server("Cloudinary Asset Management", "Upload, find and manage image and video assets in a connected Cloudinary environment.",
@@ -492,6 +508,13 @@ SERVERS: list[Server] = [
            Category.visualization, "AntV", official=True, language="TypeScript", transports=(Transport.stdio, Transport.http, Transport.sse),
            install="npx -y @antv/mcp-server-chart", repo="https://github.com/antvis/mcp-server-chart",
            tags=("visualization", "charts", "maps", "data")),
+    Server("creative-ai-code-and-styles-directory",
+           "MIT-licensed 706-repository creative AI code, game engine, shader, animation, and programmatic video index with a zero-dependency JSON-RPC 2.0 STDIO MCP server.",
+           Category.visualization, "Amarel Taylor Scott", official=True, language="Python",
+           transports=(Transport.stdio,),
+           install="python3 scripts/mcp_server.py",
+           repo="https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory",
+           tags=("creative-coding", "shaders", "gamedev", "animation", "video", "catalog")),
 
     # --- Additional first-party resources ---
     Server("Context7", "Retrieve library documentation and code examples via a hosted API; API key recommended for higher limits.",

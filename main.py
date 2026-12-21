@@ -1,4 +1,4 @@
-"""MCP Servers Directory — CLI.
+"""MCP Servers Directory - CLI.
 
 Search, filter, and export a curated registry of Model Context Protocol servers,
 and regenerate the README from it.
