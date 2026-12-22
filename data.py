@@ -561,4 +561,9 @@ SERVERS: list[Server] = [
            install="pip install markitdown-mcp",
            repo="https://github.com/microsoft/markitdown",
            tags=("markdown", "documents", "conversion", "local")),
+    Server("Leadsets", "B2B people and company search, enrichment, email verification, and company website and job scraping for AI agents.",
+           Category.data_apis, "Leadsets", official=True, transports=(Transport.http,),
+           install="(remote HTTP) https://mcp.leadsets.ai",
+           repo="https://github.com/leadsets/leadsets-mcp", homepage="https://www.leadsets.ai",
+           auth_required=True, tags=("b2b-data", "enrichment", "lead-generation", "email-verification")),
 ]
