@@ -475,7 +475,7 @@ SERVERS: list[Server] = [
            install="(remote HTTP) https://huggingface.co/mcp", repo="https://github.com/huggingface/hf-mcp-server",
            homepage="https://huggingface.co/docs/hub/agents-mcp", tags=("models", "datasets", "papers", "ml")),
     Server("Kunavo", "Check model prices, submit paid image, video or music jobs and track results by task ID. Requires a Kunavo API key.",
-           Category.ai_ml, "Kunavo", official=True, language="TypeScript", transports=(Transport.stdio, Transport.http),
+           Category.ai_ml, "Kunavo", official=True, language="TypeScript", transports=(Transport.stdio,),
            install="npx -y kunavo-mcp", repo="https://github.com/cooldk/kunavo-mcp",
            auth_required=True, tags=("pricing", "image", "video", "music")),
     Server("ElevenLabs", "Generate speech, sound effects and video using the connected workspace's credits.",
