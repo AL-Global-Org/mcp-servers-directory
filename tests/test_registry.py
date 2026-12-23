@@ -63,7 +63,9 @@ def test_first_party_ecosystem_entries_and_docs():
     names = {s.name for s in data.SERVERS}
     assert "org-brain-generator" in names
     assert "creative-ai-code-and-styles-directory" in names
-    assert "Teleion Labs Analog Org Brain & 0-100 Confidence Grader" in names
+    ours = [s for s in data.SERVERS if "teleionlabs.com" in (s.install + s.homepage)]
+    assert [s.name for s in ours if "/mcp/v1" in s.install] == ["Teleion Org Brain"], "one server, listed once"
+    assert "https://app.teleionlabs.com/mcp/v1" in next(s.install for s in ours if s.name == "Teleion Org Brain")
     assert "Windows-MCP" in names
     assert "Screenpipe" in names
     assert "agent-desktop" in names
@@ -75,10 +77,9 @@ def test_first_party_ecosystem_entries_and_docs():
 
     for url in (
         "https://github.com/Amarel-Taylor-Scott/org-brain-generator",
-        "https://teleionlabs.com/computer-use",
+        "https://teleionlabs.com/brain",
         "https://amarel-taylor-scott.github.io/playgrounds/",
         "https://teleionlabs.com/grader",
-        "https://teleionlabs.com/pricing",
     ):
         assert url in readme_text
 

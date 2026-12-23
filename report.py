@@ -108,24 +108,11 @@ def generate() -> str:
     out.append("For portable skill formats, agent extensions and marketplaces, see the "
                "[AI Agent Skills & Extensions Directory](https://github.com/Amarel-Taylor-Scott/ai-agent-skills-directory).\n")
 
-    out.append("## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem\n")
-    out.append("- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** - "
-               "MIT pure-stdlib `v0.9.0` Multi-Silo Analog `0-100%` Org Brain (`70%` Default Usable "
-               "Confidence), Computer-Use Set-of-Mark & Startup-to-Finish RFC 8785 JCS journeys, "
-               "Obsidian vault sync, and zero-dependency STDIO + HTTP `/mcp/v1` MCP server. "
-               "<!-- skillscan:allow=SML-DUP-001:ecosystem footer cross-link to cataloged repository -->")
-    out.append("- **[Teleion Labs Computer-Use Onboarding & Pre-Click Verification]"
-               "(https://teleionlabs.com/computer-use)** - "
-               "Zero-API Computer-Use legacy app/file harvesting under read-only fenced leases, "
-               "`OS-14` local PII/secret scrubbing, and pre-click `70%` analog confidence receipts.")
-    out.append("- **[Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)** - "
-               "Browser-based Analog `0-100%` Confidence, Signal Strength, and Contention playgrounds.")
-    out.append("- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)** - "
-               "Score organizational documents and agent runbooks across continuous `0-100%` analog "
-               "confidence levels (`70%` / `70/100` Default Usable Confidence) and surface cross-silo "
-               "epistemic contention.")
-    out.append("- **[Hosted Multi-Workspace Org Brain Vaults](https://teleionlabs.com/pricing)** - "
-               "Free Sandbox + Pro/Team/Agency vaults with managed OAuth 2.1 MCP endpoints.\n")
+    out.append("## Related tools and the Teleion Org Brain\n")
+    out.append("- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** - Builds an Org Brain workspace on your own machine. Open source, MIT License. <!-- skillscan:allow=SML-DUP-001:ecosystem footer cross-link to cataloged repository -->")
+    out.append("- **[Teleion Org Brain](https://teleionlabs.com/brain)** - A combined graph and vector database that supercharges your bots and agents. $49 a month, customer support, 30-day refund, no questions asked.")
+    out.append("- **[Contradiction check](https://teleionlabs.com/grader)** - Reads a text and shows where it says two different things.")
+    out.append("- **[Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)** - Small tools that run in your browser and upload nothing.\n")
 
     out.append("## What is MCP?\n")
     out.append("The Model Context Protocol standardizes how applications provide context to "
